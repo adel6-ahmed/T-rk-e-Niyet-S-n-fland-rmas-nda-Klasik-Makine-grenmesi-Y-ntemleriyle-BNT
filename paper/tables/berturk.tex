@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Önceden sabitlenmiş 18 bölmede (her hücreden 3) BERTurk nöral referansı ile en iyi klasik hatların karşılaştırması (\%). BERTurk için 3 tohumun ortalaması.}
+\label{tab:berturk}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llccccc}
+\toprule
+Temsil & Sınıf. & Duyarlılık$_U$ & BK & KD & AUROC & OSCR \\
+\midrule
+TF-IDF (karakter) & LR & 28{,}2 & 95{,}0 & 86{,}2 & 81{,}4 & 74{,}7 \\
+E5 & LR & 27{,}5 & 94{,}8 & 87{,}7 & 80{,}9 & 75{,}2 \\
+E5-PCA-256 & k-NN & 19{,}2 & 95{,}0 & 84{,}1 & 77{,}9 & 68{,}6 \\
+BERTurk (ince ayar) & softmax & 29{,}9 & 95{,}3 & 90{,}4 & 82{,}3 & 77{,}7 \\
+\bottomrule
+\end{tabular}
+\end{table}

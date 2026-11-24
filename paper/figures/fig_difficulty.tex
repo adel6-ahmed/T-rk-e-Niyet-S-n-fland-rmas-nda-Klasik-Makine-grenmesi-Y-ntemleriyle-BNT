@@ -1,0 +1,23 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth, height=0.62\columnwidth, font=\footnotesize,
+  xlabel={En yakın bilinen niyete LaBSE uzaklığı (dilim medyanı)}, ylabel={Bilinmeyen ret oranı (\%)},
+  ymajorgrids, grid style={black!12}, axis x line*=bottom, axis y line*=left,
+  /pgf/number format/use comma, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+  legend style={draw=none, fill=none, font=\scriptsize, at={(0.02,0.98)}, anchor=north west}, legend cell align=left]
+\addplot[color={rgb,255:red,42;green,120;blue,214},mark=*,mark size=1.6pt,line width=1pt] coordinates {(0.088,17.7) (0.117,21.2) (0.146,23.6) (0.181,35.1) (0.238,42.9)};
+\addlegendentry{TF-IDF (kar.) + LR}
+\addplot[color={rgb,255:red,235;green,104;blue,52},mark=square*,mark size=1.6pt,line width=1pt] coordinates {(0.088,18.6) (0.117,19.7) (0.146,21.6) (0.181,32.7) (0.238,44.2)};
+\addlegendentry{E5 + LR}
+\addplot[color={rgb,255:red,27;green,175;blue,122},mark=triangle*,mark size=1.6pt,line width=1pt] coordinates {(0.088,11.0) (0.117,13.3) (0.146,16.9) (0.181,24.7) (0.238,25.3)};
+\addlegendentry{LSA + k-NN}
+\addplot[color={rgb,255:red,98;green,80;blue,214},mark=diamond*,mark size=1.6pt,line width=1pt] coordinates {(0.088,23.1) (0.117,22.0) (0.146,24.6) (0.181,34.1) (0.238,49.0)};
+\addlegendentry{BERTurk}
+\end{axis}
+\end{tikzpicture}
+\caption{Zorluk eğrisi: bilinmeyen niyetler, en yakın bilinen niyete LaBSE merkez uzaklığına göre beş eşit
+dilime ayrılmıştır ($\alpha=0{,}05$). LaBSE hiçbir sınıflandırıcıda kullanılmadığından uzaklık bağımsız bir
+zorluk ölçüsüdür.}
+\label{fig:difficulty}
+\end{figure}

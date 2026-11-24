@@ -1,0 +1,46 @@
+{
+  "svd_dim": 256,
+  "alpha": 0.05,
+  "cv_folds": 3,
+  "cv_seed": 0,
+  "pipelines": {
+    "e5_lr": {
+      "features": "e5",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        10.0,
+        100.0,
+        1000.0,
+        10000.0
+      ]
+    },
+    "e5_svm": {
+      "features": "e5",
+      "model": "SVMModel",
+      "hp": "C",
+      "grid": [
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "e5_gmm": {
+      "features": "e5",
+      "model": "GMMModel",
+      "hp": "lam",
+      "grid": [
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        Infinity
+      ]
+    }
+  },
+  "n_splits": 60,
+  "wall_seconds": 2045.9
+}

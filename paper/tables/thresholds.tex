@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Yalnızca bilinenlerle konformal eşik ($\alpha=0{,}05$) ile test kümesinde bilinmeyen etiketleriyle seçilen kâhin eşiğin karşılaştırması (60 bölme ortalaması, \%). Kâhin eşik uygulanabilir değildir; bilinmeyenleri hiç görmemenin bedelini ölçer.}
+\label{tab:thresholds}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lccc|cccc}
+\toprule
+ & \multicolumn{3}{c|}{Konformal $\alpha=0{,}05$} & \multicolumn{4}{c}{Kâhin eşik} \\
+Hat & BK & Duy.$_U$ & F1$_{K+1}$ & $\alpha^\ast$ & BK & Duy.$_U$ & F1$_{K+1}$ \\
+\midrule
+TF-IDF (kar.) + LR & 95{,}0 & 27{,}7 & 71{,}7 & 0,13 & 86{,}3 & 51{,}2 & 74{,}1 \\
+E5 + LR & 94{,}9 & 27{,}0 & 71{,}2 & 0,13 & 86{,}5 & 50{,}5 & 73{,}8 \\
+LSA + DVM & 94{,}9 & 22{,}2 & 66{,}9 & 0,15 & 84{,}3 & 51{,}8 & 70{,}5 \\
+LSA + k-NN & 94{,}7 & 17{,}8 & 58{,}5 & 0,17 & 81{,}5 & 43{,}7 & 61{,}2 \\
+LSA + GMM & 94{,}9 & 11{,}0 & 61{,}4 & 0,14 & 85{,}7 & 30{,}1 & 62{,}6 \\
+BERTurk & 95{,}3 & 30{,}0 & 72{,}4 & 0,08 & 92{,}1 & 41{,}7 & 74{,}5 \\
+\bottomrule
+\end{tabular}
+\end{table}

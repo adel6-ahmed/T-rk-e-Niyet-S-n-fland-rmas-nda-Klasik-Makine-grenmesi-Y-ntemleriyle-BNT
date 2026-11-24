@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Eşleştirilmiş kardeş deneyi: aynı hedef niyetin aynı test ifadelerindeki ret oranı (\%). A: temel, B: bir kardeş niyet bilinen, C: sahte takas. Etki = B$-$C; köşeli parantez: hedef senaryo düzeyinde küme bootstrap \%95 GA.}
+\label{tab:paired}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllcccc}
+\toprule
+Bilinen & Temsil & Sınıf. & A & B & C & Etki (B$-$C) \\
+\midrule
+\%50 & TF-IDF (karakter) & LR & 38{,}9 & 27{,}0 & 40{,}4 & $-13{,}0$ [$-22{,}9$, $-3{,}4$] \\
+\%50 & E5 & LR & 34{,}0 & 26{,}8 & 37{,}5 & $-10{,}4$ [$-18{,}8$, $-1{,}8$] \\
+\%50 & E5-PCA-256 & k-NN & 31{,}9 & 19{,}3 & 31{,}8 & $-12{,}0$ [$-17{,}8$, $-6{,}3$] \\
+\%50 & LSA-256 & k-NN & 27{,}9 & 15{,}5 & 28{,}4 & $-12{,}3$ [$-18{,}2$, $-6{,}9$] \\
+\%75 & TF-IDF (karakter) & LR & 32{,}8 & 22{,}5 & 34{,}1 & $-11{,}6$ [$-19{,}6$, $-5{,}1$] \\
+\%75 & E5 & LR & 26{,}1 & 21{,}1 & 26{,}9 & $-6{,}4$ [$-11{,}2$, $-1{,}6$] \\
+\%75 & E5-PCA-256 & k-NN & 28{,}6 & 21{,}1 & 27{,}7 & $-6{,}0$ [$-11{,}1$, $-1{,}8$] \\
+\%75 & LSA-256 & k-NN & 22{,}1 & 14{,}2 & 23{,}1 & $-8{,}2$ [$-13{,}0$, $-3{,}8$] \\
+\bottomrule
+\end{tabular}
+\end{table}

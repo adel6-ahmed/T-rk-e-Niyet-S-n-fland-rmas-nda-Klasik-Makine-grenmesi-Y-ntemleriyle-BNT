@@ -1,0 +1,53 @@
+{
+  "svd_dim": 256,
+  "alpha": 0.05,
+  "cv_folds": 3,
+  "cv_seed": 0,
+  "pipelines": {
+    "lsa_knn": {
+      "features": "lsa",
+      "model": "KNNModel",
+      "hp": "k",
+      "grid": [
+        3,
+        5,
+        10,
+        20
+      ]
+    },
+    "char_lr": {
+      "features": "char",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "e5_lr": {
+      "features": "e5",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        10.0,
+        100.0,
+        1000.0,
+        10000.0
+      ]
+    },
+    "e5p_knn": {
+      "features": "e5p",
+      "model": "KNNModel",
+      "hp": "k",
+      "grid": [
+        3,
+        5,
+        10,
+        20
+      ]
+    }
+  },
+  "n_splits": 80,
+  "wall_seconds": 3323.8
+}

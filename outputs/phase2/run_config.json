@@ -1,0 +1,75 @@
+{
+  "svd_dim": 256,
+  "alpha": 0.05,
+  "cv_folds": 3,
+  "cv_seed": 0,
+  "pipelines": {
+    "lsa_lr": {
+      "features": "lsa",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "lsa_svm": {
+      "features": "lsa",
+      "model": "SVMModel",
+      "hp": "C",
+      "grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "lsa_knn": {
+      "features": "lsa",
+      "model": "KNNModel",
+      "hp": "k",
+      "grid": [
+        3,
+        5,
+        10,
+        20
+      ]
+    },
+    "lsa_gmm": {
+      "features": "lsa",
+      "model": "GMMModel",
+      "hp": "lam",
+      "grid": [
+        0.3,
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        "inf"
+      ]
+    },
+    "char_lr": {
+      "features": "char",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "word_lr": {
+      "features": "word",
+      "model": "LRModel",
+      "hp": "C",
+      "grid": [
+        10.0,
+        100.0,
+        1000.0
+      ]
+    }
+  },
+  "n_splits": 60,
+  "wall_seconds": 4588.8,
+  "note": "lsa_gmm rerun with lam=inf added; rows merged from outputs/phase2_gmm"
+}

@@ -1,0 +1,872 @@
+{
+  "n_examples": 16521,
+  "partition_sizes": {
+    "train": 11514,
+    "dev": 2033,
+    "test": 2974
+  },
+  "n_scenarios": 18,
+  "n_intents": 60,
+  "taxonomy": {
+    "alarm": [
+      "alarm_query",
+      "alarm_remove",
+      "alarm_set"
+    ],
+    "audio": [
+      "audio_volume_down",
+      "audio_volume_mute",
+      "audio_volume_other",
+      "audio_volume_up"
+    ],
+    "calendar": [
+      "calendar_query",
+      "calendar_remove",
+      "calendar_set"
+    ],
+    "cooking": [
+      "cooking_query",
+      "cooking_recipe"
+    ],
+    "datetime": [
+      "datetime_convert",
+      "datetime_query"
+    ],
+    "email": [
+      "email_addcontact",
+      "email_query",
+      "email_querycontact",
+      "email_sendemail"
+    ],
+    "general": [
+      "general_greet",
+      "general_joke",
+      "general_quirky"
+    ],
+    "iot": [
+      "iot_cleaning",
+      "iot_coffee",
+      "iot_hue_lightchange",
+      "iot_hue_lightdim",
+      "iot_hue_lightoff",
+      "iot_hue_lighton",
+      "iot_hue_lightup",
+      "iot_wemo_off",
+      "iot_wemo_on"
+    ],
+    "lists": [
+      "lists_createoradd",
+      "lists_query",
+      "lists_remove"
+    ],
+    "music": [
+      "music_dislikeness",
+      "music_likeness",
+      "music_query",
+      "music_settings"
+    ],
+    "news": [
+      "news_query"
+    ],
+    "play": [
+      "play_audiobook",
+      "play_game",
+      "play_music",
+      "play_podcasts",
+      "play_radio"
+    ],
+    "qa": [
+      "qa_currency",
+      "qa_definition",
+      "qa_factoid",
+      "qa_maths",
+      "qa_stock"
+    ],
+    "recommendation": [
+      "recommendation_events",
+      "recommendation_locations",
+      "recommendation_movies"
+    ],
+    "social": [
+      "social_post",
+      "social_query"
+    ],
+    "takeaway": [
+      "takeaway_order",
+      "takeaway_query"
+    ],
+    "transport": [
+      "transport_query",
+      "transport_taxi",
+      "transport_ticket",
+      "transport_traffic"
+    ],
+    "weather": [
+      "weather_query"
+    ]
+  },
+  "scenario_sizes": {
+    "alarm": 3,
+    "audio": 4,
+    "calendar": 3,
+    "cooking": 2,
+    "datetime": 2,
+    "email": 4,
+    "general": 3,
+    "iot": 9,
+    "lists": 3,
+    "music": 4,
+    "news": 1,
+    "play": 5,
+    "qa": 5,
+    "recommendation": 3,
+    "social": 2,
+    "takeaway": 2,
+    "transport": 4,
+    "weather": 1
+  },
+  "intent_support": {
+    "alarm_query": {
+      "train": 130,
+      "dev": 19,
+      "test": 34
+    },
+    "alarm_remove": {
+      "train": 78,
+      "dev": 14,
+      "test": 21
+    },
+    "alarm_set": {
+      "train": 182,
+      "dev": 31,
+      "test": 41
+    },
+    "audio_volume_down": {
+      "train": 52,
+      "dev": 8,
+      "test": 11
+    },
+    "audio_volume_mute": {
+      "train": 110,
+      "dev": 15,
+      "test": 32
+    },
+    "audio_volume_other": {
+      "train": 18,
+      "dev": 0,
+      "test": 6
+    },
+    "audio_volume_up": {
+      "train": 110,
+      "dev": 12,
+      "test": 13
+    },
+    "calendar_query": {
+      "train": 566,
+      "dev": 102,
+      "test": 126
+    },
+    "calendar_remove": {
+      "train": 312,
+      "dev": 47,
+      "test": 67
+    },
+    "calendar_set": {
+      "train": 810,
+      "dev": 131,
+      "test": 209
+    },
+    "cooking_query": {
+      "train": 4,
+      "dev": 2,
+      "test": 0
+    },
+    "cooking_recipe": {
+      "train": 207,
+      "dev": 41,
+      "test": 72
+    },
+    "datetime_convert": {
+      "train": 52,
+      "dev": 9,
+      "test": 15
+    },
+    "datetime_query": {
+      "train": 350,
+      "dev": 64,
+      "test": 88
+    },
+    "email_addcontact": {
+      "train": 54,
+      "dev": 5,
+      "test": 12
+    },
+    "email_query": {
+      "train": 418,
+      "dev": 73,
+      "test": 119
+    },
+    "email_querycontact": {
+      "train": 127,
+      "dev": 16,
+      "test": 26
+    },
+    "email_sendemail": {
+      "train": 354,
+      "dev": 63,
+      "test": 114
+    },
+    "general_greet": {
+      "train": 25,
+      "dev": 2,
+      "test": 1
+    },
+    "general_joke": {
+      "train": 72,
+      "dev": 15,
+      "test": 19
+    },
+    "general_quirky": {
+      "train": 555,
+      "dev": 105,
+      "test": 169
+    },
+    "iot_cleaning": {
+      "train": 93,
+      "dev": 19,
+      "test": 26
+    },
+    "iot_coffee": {
+      "train": 124,
+      "dev": 14,
+      "test": 36
+    },
+    "iot_hue_lightchange": {
+      "train": 125,
+      "dev": 22,
+      "test": 36
+    },
+    "iot_hue_lightdim": {
+      "train": 76,
+      "dev": 17,
+      "test": 21
+    },
+    "iot_hue_lightoff": {
+      "train": 153,
+      "dev": 17,
+      "test": 43
+    },
+    "iot_hue_lighton": {
+      "train": 22,
+      "dev": 5,
+      "test": 3
+    },
+    "iot_hue_lightup": {
+      "train": 76,
+      "dev": 12,
+      "test": 27
+    },
+    "iot_wemo_off": {
+      "train": 52,
+      "dev": 5,
+      "test": 18
+    },
+    "iot_wemo_on": {
+      "train": 48,
+      "dev": 7,
+      "test": 10
+    },
+    "lists_createoradd": {
+      "train": 177,
+      "dev": 25,
+      "test": 39
+    },
+    "lists_query": {
+      "train": 198,
+      "dev": 50,
+      "test": 51
+    },
+    "lists_remove": {
+      "train": 164,
+      "dev": 37,
+      "test": 52
+    },
+    "music_dislikeness": {
+      "train": 14,
+      "dev": 2,
+      "test": 4
+    },
+    "music_likeness": {
+      "train": 113,
+      "dev": 16,
+      "test": 36
+    },
+    "music_query": {
+      "train": 154,
+      "dev": 30,
+      "test": 35
+    },
+    "music_settings": {
+      "train": 51,
+      "dev": 8,
+      "test": 6
+    },
+    "news_query": {
+      "train": 503,
+      "dev": 82,
+      "test": 124
+    },
+    "play_audiobook": {
+      "train": 150,
+      "dev": 35,
+      "test": 41
+    },
+    "play_game": {
+      "train": 112,
+      "dev": 22,
+      "test": 35
+    },
+    "play_music": {
+      "train": 639,
+      "dev": 123,
+      "test": 176
+    },
+    "play_podcasts": {
+      "train": 193,
+      "dev": 34,
+      "test": 63
+    },
+    "play_radio": {
+      "train": 283,
+      "dev": 46,
+      "test": 72
+    },
+    "qa_currency": {
+      "train": 142,
+      "dev": 32,
+      "test": 39
+    },
+    "qa_definition": {
+      "train": 267,
+      "dev": 55,
+      "test": 57
+    },
+    "qa_factoid": {
+      "train": 544,
+      "dev": 90,
+      "test": 141
+    },
+    "qa_maths": {
+      "train": 78,
+      "dev": 13,
+      "test": 25
+    },
+    "qa_stock": {
+      "train": 152,
+      "dev": 24,
+      "test": 26
+    },
+    "recommendation_events": {
+      "train": 190,
+      "dev": 26,
+      "test": 43
+    },
+    "recommendation_locations": {
+      "train": 173,
+      "dev": 31,
+      "test": 31
+    },
+    "recommendation_movies": {
+      "train": 70,
+      "dev": 12,
+      "test": 20
+    },
+    "social_post": {
+      "train": 283,
+      "dev": 50,
+      "test": 81
+    },
+    "social_query": {
+      "train": 108,
+      "dev": 18,
+      "test": 25
+    },
+    "takeaway_order": {
+      "train": 135,
+      "dev": 20,
+      "test": 22
+    },
+    "takeaway_query": {
+      "train": 122,
+      "dev": 24,
+      "test": 35
+    },
+    "transport_query": {
+      "train": 227,
+      "dev": 36,
+      "test": 51
+    },
+    "transport_taxi": {
+      "train": 100,
+      "dev": 27,
+      "test": 23
+    },
+    "transport_ticket": {
+      "train": 127,
+      "dev": 25,
+      "test": 35
+    },
+    "transport_traffic": {
+      "train": 117,
+      "dev": 22,
+      "test": 15
+    },
+    "weather_query": {
+      "train": 573,
+      "dev": 126,
+      "test": 156
+    }
+  },
+  "intents_missing_in": {
+    "train": [],
+    "dev": [
+      "audio_volume_other"
+    ],
+    "test": [
+      "cooking_query"
+    ]
+  },
+  "cross_split_duplicate_texts": 241,
+  "test_utterances_with_text_in_train": 153,
+  "within_split_duplicates": 435,
+  "texts_with_conflicting_labels": 36,
+  "examples_cross_split": [
+    {
+      "text": "sessiz",
+      "partitions": [
+        "test",
+        "train"
+      ],
+      "intents": [
+        "audio_volume_mute"
+      ]
+    },
+    {
+      "text": "yatak odasındaki ışıkları kapat",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "iot_hue_lightoff"
+      ]
+    },
+    {
+      "text": "mutfaktaki ışıkları kıs",
+      "partitions": [
+        "test",
+        "train"
+      ],
+      "intents": [
+        "iot_hue_lightdim"
+      ]
+    },
+    {
+      "text": "naber",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "email_querycontact",
+        "general_greet",
+        "general_quirky"
+      ]
+    },
+    {
+      "text": "hangi alarmları kurdum",
+      "partitions": [
+        "test",
+        "train"
+      ],
+      "intents": [
+        "alarm_query"
+      ]
+    },
+    {
+      "text": "bugün günlerden ne",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "datetime_query"
+      ]
+    },
+    {
+      "text": "yağmur yağacak mı",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "weather_query"
+      ]
+    },
+    {
+      "text": "bu hafta hava nasıl",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "weather_query"
+      ]
+    },
+    {
+      "text": "bu haftanın hava durumu nasıl",
+      "partitions": [
+        "dev",
+        "test"
+      ],
+      "intents": [
+        "weather_query"
+      ]
+    },
+    {
+      "text": "tarih ne",
+      "partitions": [
+        "dev",
+        "test"
+      ],
+      "intents": [
+        "datetime_query"
+      ]
+    },
+    {
+      "text": "caz dinlemek istiyorum",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "play_music"
+      ]
+    },
+    {
+      "text": "ışıkları kıs",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "iot_hue_lightdim"
+      ]
+    },
+    {
+      "text": "şimdi kahve istiyorum",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "iot_coffee"
+      ]
+    },
+    {
+      "text": "yarın sabah altıya alarm kur",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "alarm_set"
+      ]
+    },
+    {
+      "text": "sesi aç",
+      "partitions": [
+        "dev",
+        "train"
+      ],
+      "intents": [
+        "audio_volume_up"
+      ]
+    },
+    {
+      "text": "sesi kapat",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "audio_volume_mute"
+      ]
+    },
+    {
+      "text": "prizi aç",
+      "partitions": [
+        "test",
+        "train"
+      ],
+      "intents": [
+        "iot_wemo_on"
+      ]
+    },
+    {
+      "text": "saat kaç",
+      "partitions": [
+        "test",
+        "train"
+      ],
+      "intents": [
+        "datetime_query"
+      ]
+    },
+    {
+      "text": "bugün hava nasıl",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "weather_query"
+      ]
+    },
+    {
+      "text": "bu şarkı hangisi",
+      "partitions": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "intents": [
+        "music_query"
+      ]
+    }
+  ],
+  "examples_conflicting": [
+    {
+      "text": "naber",
+      "intents": [
+        "email_querycontact",
+        "general_greet",
+        "general_quirky"
+      ],
+      "partitions": [
+        "dev",
+        "train"
+      ]
+    },
+    {
+      "text": "ışıkları daha parlak yap",
+      "intents": [
+        "iot_hue_lighton",
+        "iot_hue_lightup"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "ışıklar kapansın",
+      "intents": [
+        "iot_hue_lightoff",
+        "iot_hue_lighton"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "ışığı aç",
+      "intents": [
+        "iot_hue_lightup",
+        "iot_wemo_on"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "ışıkları kapat",
+      "intents": [
+        "iot_hue_lightdim",
+        "iot_hue_lightoff",
+        "iot_hue_lightup"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "kapat",
+      "intents": [
+        "iot_hue_lightoff",
+        "iot_wemo_off"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "oturma odasındaki ışıkları kapat",
+      "intents": [
+        "iot_hue_lightdim",
+        "iot_hue_lightoff"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "sesi kıs",
+      "intents": [
+        "audio_volume_down",
+        "audio_volume_mute"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "bugün nasılsın",
+      "intents": [
+        "general_greet",
+        "general_quirky"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "ışıkları aç",
+      "intents": [
+        "iot_hue_lighton",
+        "iot_hue_lightup"
+      ],
+      "partitions": [
+        "dev",
+        "train"
+      ]
+    },
+    {
+      "text": "merhaba ne yapıyorsun",
+      "intents": [
+        "general_greet",
+        "general_quirky"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "şarkı ismi aç",
+      "intents": [
+        "play_audiobook",
+        "play_music"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "olly bana alarmlarımı söyle",
+      "intents": [
+        "alarm_query",
+        "general_greet"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "iyi geceler",
+      "intents": [
+        "audio_volume_mute",
+        "iot_hue_lightoff"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "mfö çal",
+      "intents": [
+        "play_game",
+        "play_music"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "gün batımı ne zaman",
+      "intents": [
+        "datetime_query",
+        "qa_factoid"
+      ],
+      "partitions": [
+        "dev",
+        "train"
+      ]
+    },
+    {
+      "text": "haberleri aç",
+      "intents": [
+        "news_query",
+        "play_radio"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "tarkan dan ölürüm sana yı çal",
+      "intents": [
+        "play_audiobook",
+        "play_music"
+      ],
+      "partitions": [
+        "train"
+      ]
+    },
+    {
+      "text": "çalmayı durdur",
+      "intents": [
+        "audio_volume_mute",
+        "play_audiobook"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "text": "kedi gibi yi çal",
+      "intents": [
+        "play_music",
+        "play_podcasts"
+      ],
+      "partitions": [
+        "test",
+        "train"
+      ]
+    }
+  ],
+  "source": {
+    "tarball": "amazon-massive-dataset-1.1.tar.gz",
+    "tarball_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+    "jsonl_sha256": "7823b94a69fd1f249e06b3535e33dcf113ad0bb9493439bc2c9131552ac0ef29"
+  }
+}

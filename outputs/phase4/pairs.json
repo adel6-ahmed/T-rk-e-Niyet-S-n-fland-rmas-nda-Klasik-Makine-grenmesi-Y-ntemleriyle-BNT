@@ -1,0 +1,722 @@
+[
+  {
+    "base_split": "R2_k50_s08",
+    "target": "play_music",
+    "target_scenario": "play",
+    "in_B": "play_radio",
+    "in_C": "calendar_remove",
+    "d": "social_post",
+    "d_scenario": "social",
+    "sham_scenario": "calendar",
+    "train_count": {
+      "s": 283,
+      "s_sham": 312,
+      "d": 283
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_00",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s00",
+    "target": "email_querycontact",
+    "target_scenario": "email",
+    "in_B": "email_sendemail",
+    "in_C": "datetime_query",
+    "d": "qa_definition",
+    "d_scenario": "qa",
+    "sham_scenario": "datetime",
+    "train_count": {
+      "s": 354,
+      "s_sham": 350,
+      "d": 267
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k50_01",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s07",
+    "target": "lists_createoradd",
+    "target_scenario": "lists",
+    "in_B": "lists_remove",
+    "in_C": "recommendation_locations",
+    "d": "music_query",
+    "d_scenario": "music",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 164,
+      "s_sham": 173,
+      "d": 154
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_02",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s03",
+    "target": "calendar_query",
+    "target_scenario": "calendar",
+    "in_B": "calendar_remove",
+    "in_C": "social_post",
+    "d": "play_radio",
+    "d_scenario": "play",
+    "sham_scenario": "social",
+    "train_count": {
+      "s": 312,
+      "s_sham": 283,
+      "d": 283
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_03",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s06",
+    "target": "audio_volume_mute",
+    "target_scenario": "audio",
+    "in_B": "audio_volume_other",
+    "in_C": "music_dislikeness",
+    "d": "iot_hue_lighton",
+    "d_scenario": "iot",
+    "sham_scenario": "music",
+    "train_count": {
+      "s": 18,
+      "s_sham": 14,
+      "d": 22
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k50_04",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s05",
+    "target": "alarm_remove",
+    "target_scenario": "alarm",
+    "in_B": "alarm_query",
+    "in_C": "iot_hue_lightchange",
+    "d": "email_querycontact",
+    "d_scenario": "email",
+    "sham_scenario": "iot",
+    "train_count": {
+      "s": 130,
+      "s_sham": 125,
+      "d": 127
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_05",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s03",
+    "target": "iot_hue_lightchange",
+    "target_scenario": "iot",
+    "in_B": "iot_hue_lighton",
+    "in_C": "audio_volume_other",
+    "d": "general_greet",
+    "d_scenario": "general",
+    "sham_scenario": "audio",
+    "train_count": {
+      "s": 22,
+      "s_sham": 18,
+      "d": 25
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_06",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s09",
+    "target": "qa_maths",
+    "target_scenario": "qa",
+    "in_B": "qa_factoid",
+    "in_C": "calendar_query",
+    "d": "general_quirky",
+    "d_scenario": "general",
+    "sham_scenario": "calendar",
+    "train_count": {
+      "s": 544,
+      "s_sham": 566,
+      "d": 555
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_07",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s09",
+    "target": "music_query",
+    "target_scenario": "music",
+    "in_B": "music_dislikeness",
+    "in_C": "cooking_query",
+    "d": "audio_volume_other",
+    "d_scenario": "audio",
+    "sham_scenario": "cooking",
+    "train_count": {
+      "s": 14,
+      "s_sham": 4,
+      "d": 18
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k50_08",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s00",
+    "target": "general_quirky",
+    "target_scenario": "general",
+    "in_B": "general_joke",
+    "in_C": "recommendation_movies",
+    "d": "iot_hue_lightdim",
+    "d_scenario": "iot",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 72,
+      "s_sham": 70,
+      "d": 76
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_09",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s08",
+    "target": "transport_traffic",
+    "target_scenario": "transport",
+    "in_B": "transport_taxi",
+    "in_C": "play_game",
+    "d": "iot_cleaning",
+    "d_scenario": "iot",
+    "sham_scenario": "play",
+    "train_count": {
+      "s": 100,
+      "s_sham": 112,
+      "d": 93
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_10",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s09",
+    "target": "recommendation_movies",
+    "target_scenario": "recommendation",
+    "in_B": "recommendation_locations",
+    "in_C": "lists_createoradd",
+    "d": "iot_hue_lightoff",
+    "d_scenario": "iot",
+    "sham_scenario": "lists",
+    "train_count": {
+      "s": 173,
+      "s_sham": 177,
+      "d": 153
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_11",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s02",
+    "target": "social_query",
+    "target_scenario": "social",
+    "in_B": "social_post",
+    "in_C": "play_radio",
+    "d": "qa_definition",
+    "d_scenario": "qa",
+    "sham_scenario": "play",
+    "train_count": {
+      "s": 283,
+      "s_sham": 283,
+      "d": 267
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_12",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s06",
+    "target": "datetime_convert",
+    "target_scenario": "datetime",
+    "in_B": "datetime_query",
+    "in_C": "email_sendemail",
+    "d": "play_radio",
+    "d_scenario": "play",
+    "sham_scenario": "email",
+    "train_count": {
+      "s": 350,
+      "s_sham": 354,
+      "d": 283
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_13",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s04",
+    "target": "cooking_recipe",
+    "target_scenario": "cooking",
+    "in_B": "cooking_query",
+    "in_C": "audio_volume_other",
+    "d": "music_dislikeness",
+    "d_scenario": "music",
+    "sham_scenario": "audio",
+    "train_count": {
+      "s": 4,
+      "s_sham": 18,
+      "d": 14
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k50_14",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s01",
+    "target": "takeaway_order",
+    "target_scenario": "takeaway",
+    "in_B": "takeaway_query",
+    "in_C": "iot_coffee",
+    "d": "transport_ticket",
+    "d_scenario": "transport",
+    "sham_scenario": "iot",
+    "train_count": {
+      "s": 122,
+      "s_sham": 124,
+      "d": 127
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_15",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s00",
+    "target": "play_radio",
+    "target_scenario": "play",
+    "in_B": "play_podcasts",
+    "in_C": "recommendation_events",
+    "d": "lists_query",
+    "d_scenario": "lists",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 193,
+      "s_sham": 190,
+      "d": 198
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_16",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s07",
+    "target": "email_sendemail",
+    "target_scenario": "email",
+    "in_B": "email_query",
+    "in_C": "calendar_remove",
+    "d": "datetime_query",
+    "d_scenario": "datetime",
+    "sham_scenario": "calendar",
+    "train_count": {
+      "s": 418,
+      "s_sham": 312,
+      "d": 350
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k50_17",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s02",
+    "target": "lists_query",
+    "target_scenario": "lists",
+    "in_B": "lists_createoradd",
+    "in_C": "alarm_set",
+    "d": "recommendation_locations",
+    "d_scenario": "recommendation",
+    "sham_scenario": "alarm",
+    "train_count": {
+      "s": 177,
+      "s_sham": 182,
+      "d": 173
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_18",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k50_s00",
+    "target": "calendar_query",
+    "target_scenario": "calendar",
+    "in_B": "calendar_remove",
+    "in_C": "play_radio",
+    "d": "qa_definition",
+    "d_scenario": "qa",
+    "sham_scenario": "play",
+    "train_count": {
+      "s": 312,
+      "s_sham": 283,
+      "d": 267
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k50_19",
+    "known_ratio": 0.5
+  },
+  {
+    "base_split": "R2_k75_s07",
+    "target": "cooking_recipe",
+    "target_scenario": "cooking",
+    "in_B": "cooking_query",
+    "in_C": "music_dislikeness",
+    "d": "audio_volume_other",
+    "d_scenario": "audio",
+    "sham_scenario": "music",
+    "train_count": {
+      "s": 4,
+      "s_sham": 14,
+      "d": 18
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_00",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s09",
+    "target": "recommendation_movies",
+    "target_scenario": "recommendation",
+    "in_B": "recommendation_locations",
+    "in_C": "lists_createoradd",
+    "d": "alarm_set",
+    "d_scenario": "alarm",
+    "sham_scenario": "lists",
+    "train_count": {
+      "s": 173,
+      "s_sham": 177,
+      "d": 182
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_01",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s08",
+    "target": "takeaway_query",
+    "target_scenario": "takeaway",
+    "in_B": "takeaway_order",
+    "in_C": "transport_ticket",
+    "d": "alarm_query",
+    "d_scenario": "alarm",
+    "sham_scenario": "transport",
+    "train_count": {
+      "s": 135,
+      "s_sham": 127,
+      "d": 130
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_02",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s07",
+    "target": "alarm_query",
+    "target_scenario": "alarm",
+    "in_B": "alarm_set",
+    "in_C": "recommendation_events",
+    "d": "lists_createoradd",
+    "d_scenario": "lists",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 182,
+      "s_sham": 190,
+      "d": 177
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_03",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s08",
+    "target": "calendar_remove",
+    "target_scenario": "calendar",
+    "in_B": "calendar_set",
+    "in_C": "general_quirky",
+    "d": "play_music",
+    "d_scenario": "play",
+    "sham_scenario": "general",
+    "train_count": {
+      "s": 810,
+      "s_sham": 555,
+      "d": 639
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_04",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s00",
+    "target": "qa_factoid",
+    "target_scenario": "qa",
+    "in_B": "qa_definition",
+    "in_C": "lists_query",
+    "d": "play_radio",
+    "d_scenario": "play",
+    "sham_scenario": "lists",
+    "train_count": {
+      "s": 267,
+      "s_sham": 198,
+      "d": 283
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_05",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s06",
+    "target": "email_query",
+    "target_scenario": "email",
+    "in_B": "email_sendemail",
+    "in_C": "datetime_query",
+    "d": "calendar_remove",
+    "d_scenario": "calendar",
+    "sham_scenario": "datetime",
+    "train_count": {
+      "s": 354,
+      "s_sham": 350,
+      "d": 312
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_06",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s00",
+    "target": "music_query",
+    "target_scenario": "music",
+    "in_B": "music_settings",
+    "in_C": "recommendation_movies",
+    "d": "audio_volume_down",
+    "d_scenario": "audio",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 51,
+      "s_sham": 70,
+      "d": 52
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_07",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s01",
+    "target": "audio_volume_up",
+    "target_scenario": "audio",
+    "in_B": "audio_volume_mute",
+    "in_C": "music_likeness",
+    "d": "play_game",
+    "d_scenario": "play",
+    "sham_scenario": "music",
+    "train_count": {
+      "s": 110,
+      "s_sham": 113,
+      "d": 112
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_08",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s09",
+    "target": "transport_taxi",
+    "target_scenario": "transport",
+    "in_B": "transport_traffic",
+    "in_C": "qa_currency",
+    "d": "music_likeness",
+    "d_scenario": "music",
+    "sham_scenario": "qa",
+    "train_count": {
+      "s": 117,
+      "s_sham": 142,
+      "d": 113
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_09",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s02",
+    "target": "general_joke",
+    "target_scenario": "general",
+    "in_B": "general_greet",
+    "in_C": "cooking_query",
+    "d": "iot_hue_lighton",
+    "d_scenario": "iot",
+    "sham_scenario": "cooking",
+    "train_count": {
+      "s": 25,
+      "s_sham": 4,
+      "d": 22
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_10",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s08",
+    "target": "datetime_query",
+    "target_scenario": "datetime",
+    "in_B": "datetime_convert",
+    "in_C": "general_joke",
+    "d": "audio_volume_down",
+    "d_scenario": "audio",
+    "sham_scenario": "general",
+    "train_count": {
+      "s": 52,
+      "s_sham": 72,
+      "d": 52
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_11",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s09",
+    "target": "lists_remove",
+    "target_scenario": "lists",
+    "in_B": "lists_query",
+    "in_C": "recommendation_events",
+    "d": "play_podcasts",
+    "d_scenario": "play",
+    "sham_scenario": "recommendation",
+    "train_count": {
+      "s": 198,
+      "s_sham": 190,
+      "d": 193
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_12",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s06",
+    "target": "play_game",
+    "target_scenario": "play",
+    "in_B": "play_audiobook",
+    "in_C": "lists_remove",
+    "d": "qa_stock",
+    "d_scenario": "qa",
+    "sham_scenario": "lists",
+    "train_count": {
+      "s": 150,
+      "s_sham": 164,
+      "d": 152
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_13",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s04",
+    "target": "social_post",
+    "target_scenario": "social",
+    "in_B": "social_query",
+    "in_C": "transport_taxi",
+    "d": "audio_volume_mute",
+    "d_scenario": "audio",
+    "sham_scenario": "transport",
+    "train_count": {
+      "s": 108,
+      "s_sham": 100,
+      "d": 110
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_14",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s03",
+    "target": "cooking_recipe",
+    "target_scenario": "cooking",
+    "in_B": "cooking_query",
+    "in_C": "audio_volume_other",
+    "d": "music_dislikeness",
+    "d_scenario": "music",
+    "sham_scenario": "audio",
+    "train_count": {
+      "s": 4,
+      "s_sham": 18,
+      "d": 14
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_15",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s00",
+    "target": "recommendation_locations",
+    "target_scenario": "recommendation",
+    "in_B": "recommendation_movies",
+    "in_C": "qa_maths",
+    "d": "general_joke",
+    "d_scenario": "general",
+    "sham_scenario": "qa",
+    "train_count": {
+      "s": 70,
+      "s_sham": 78,
+      "d": 72
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_16",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s02",
+    "target": "takeaway_order",
+    "target_scenario": "takeaway",
+    "in_B": "takeaway_query",
+    "in_C": "email_querycontact",
+    "d": "iot_coffee",
+    "d_scenario": "iot",
+    "sham_scenario": "email",
+    "train_count": {
+      "s": 122,
+      "s_sham": 127,
+      "d": 124
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_17",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s04",
+    "target": "alarm_set",
+    "target_scenario": "alarm",
+    "in_B": "alarm_remove",
+    "in_C": "transport_taxi",
+    "d": "qa_maths",
+    "d_scenario": "qa",
+    "sham_scenario": "transport",
+    "train_count": {
+      "s": 78,
+      "s_sham": 100,
+      "d": 78
+    },
+    "flag_count_mismatch": true,
+    "pair_id": "P_k75_18",
+    "known_ratio": 0.75
+  },
+  {
+    "base_split": "R2_k75_s08",
+    "target": "calendar_query",
+    "target_scenario": "calendar",
+    "in_B": "calendar_remove",
+    "in_C": "datetime_query",
+    "d": "play_radio",
+    "d_scenario": "play",
+    "sham_scenario": "datetime",
+    "train_count": {
+      "s": 312,
+      "s_sham": 350,
+      "d": 283
+    },
+    "flag_count_mismatch": false,
+    "pair_id": "P_k75_19",
+    "known_ratio": 0.75
+  }
+]
