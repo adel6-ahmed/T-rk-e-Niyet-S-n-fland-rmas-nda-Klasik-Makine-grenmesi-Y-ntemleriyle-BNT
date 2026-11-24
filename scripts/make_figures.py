@@ -93,7 +93,7 @@ def thresholds_table():
              r"etiketleriyle seçilen kâhin eşiğin karşılaştırması (60 bölme ortalaması, \%). Kâhin eşik "
              r"uygulanabilir değildir; bilinmeyenleri hiç görmemenin bedelini ölçer.}",
              r"\label{tab:thresholds}", r"\small", r"\setlength{\tabcolsep}{2.5pt}",
-             r"\begin{tabular}{lccc|cccc}", r"\toprule",
+             r"\resizebox{\columnwidth}{!}{\begin{tabular}{lccc|cccc}", r"\toprule",
              r" & \multicolumn{3}{c|}{Konformal $\alpha=0{,}05$} & \multicolumn{4}{c}{Kâhin eşik} \\",
              r"Hat & BK & Duy.$_U$ & F1$_{K+1}$ & $\alpha^\ast$ & BK & Duy.$_U$ & F1$_{K+1}$ \\", r"\midrule"]
     for p, lab in order:
@@ -101,7 +101,7 @@ def thresholds_table():
         lines.append(f"{lab} & {pc(c.known_acceptance)} & {pc(c.unknown_macro_recall)} & {pc(c.open_macro_f1)} & "
                      f"{tr(o.alpha)} & {pc(o.known_acceptance)} & {pc(o.unknown_macro_recall)} & "
                      f"{pc(o.open_macro_f1)} \\\\")
-    lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    lines += [r"\bottomrule", r"\end{tabular}}", r"\end{table}"]
     (ROOT / "paper" / "tables" / "thresholds.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

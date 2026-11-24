@@ -141,7 +141,7 @@ def table_paired():
              r"\caption{Eşleştirilmiş kardeş deneyi: aynı hedef niyetin aynı test ifadelerindeki ret oranı (\%). "
              r"A: temel, B: bir kardeş niyet bilinen, C: sahte takas. Etki = B$-$C; köşeli parantez: hedef "
              r"senaryo düzeyinde küme bootstrap \%95 GA.}", r"\label{tab:paired}", r"\small",
-             r"\setlength{\tabcolsep}{3pt}", r"\begin{tabular}{lllcccc}", r"\toprule",
+             r"\setlength{\tabcolsep}{3pt}", r"\resizebox{\columnwidth}{!}{\begin{tabular}{lllcccc}", r"\toprule",
              r"Bilinen & Temsil & Sınıf. & A & B & C & Etki (B$-$C) \\", r"\midrule"]
     for _, r in s.sort_values(["known_ratio", "pipeline"]).iterrows():
         rep, clf = NAMES.get(r.pipeline, (r.pipeline, ""))
@@ -149,7 +149,7 @@ def table_paired():
             return f"${pct(x)}$"
         lines.append(f"\\%{int(r.known_ratio * 100)} & {rep} & {clf} & {pct(r.mean_recall_A)} & {pct(r.mean_recall_B)} & "
                      f"{pct(r.mean_recall_C)} & {m(r.effect)} [{m(r.effect_lo)}, {m(r.effect_hi)}] \\\\")
-    lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    lines += [r"\bottomrule", r"\end{tabular}}", r"\end{table}"]
     (TAB / "paired.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -172,13 +172,14 @@ def table_berturk(m: pd.DataFrame):
     lines = [r"\begin{table}[t]", r"\centering",
              r"\caption{Önceden sabitlenmiş 18 bölmede (her hücreden 3) BERTurk nöral referansı ile en iyi klasik "
              r"hatların karşılaştırması (\%). BERTurk için 3 tohumun ortalaması.}", r"\label{tab:berturk}",
-             r"\small", r"\setlength{\tabcolsep}{3pt}", r"\begin{tabular}{llccccc}", r"\toprule",
+             r"\small", r"\setlength{\tabcolsep}{3pt}", r"\resizebox{\columnwidth}{!}{\begin{tabular}{llccccc}",
+             r"\toprule",
              r"Temsil & Sınıf. & Duyarlılık$_U$ & BK & KD & AUROC & OSCR \\", r"\midrule"]
     for p_ in ["char_lr", "e5_lr", "e5p_knn", "berturk_ft"]:
         if p_ in g.index:
             rep, clf = NAMES[p_]
             lines.append(f"{rep} & {clf} & " + " & ".join(pct(g.loc[p_, c]) for c in cols) + r" \\")
-    lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    lines += [r"\bottomrule", r"\end{tabular}}", r"\end{table}"]
     (TAB / "berturk.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
