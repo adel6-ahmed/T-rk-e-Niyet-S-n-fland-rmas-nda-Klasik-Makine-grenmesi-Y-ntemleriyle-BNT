@@ -1,0 +1,24 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.88\columnwidth, height=0.78\columnwidth, font=\footnotesize,
+  xlabel={A'ya göre ret oranı değişimi (puan)}, ytick={0,...,7},
+  yticklabels={{E5-PCA+k-NN \%75},{LSA+k-NN \%75},{E5+LR \%75},{TF-IDF+LR \%75},{E5-PCA+k-NN \%50},{LSA+k-NN \%50},{E5+LR \%50},{TF-IDF+LR \%50}}, yticklabel style={font=\scriptsize}, ymin=-0.6, ymax=7.6,
+  xmajorgrids, grid style={black!12}, axis x line*=bottom, axis y line*=left, /pgf/number format/use comma,
+  legend style={draw=none, fill=none, font=\scriptsize, at={(0.5,1.01)}, anchor=south, legend columns=2,
+    /tikz/every even column/.append style={column sep=8pt}}, legend cell align=left]
+\draw[black!30] (axis cs:0,-0.6) -- (axis cs:0,7.6);
+\addplot[only marks, mark=*, mark size=1.6pt, color={rgb,255:red,42;green,120;blue,214},
+  error bars/.cd, x dir=both, x explicit, error bar style={line width=0.9pt}] coordinates {(-6.9,0.15) += (4.5,0) -= (5.3,0) (-7.2,1.15) += (4.1,0) -= (4.5,0) (-6.0,2.15) += (5.4,0) -= (5.8,0) (-10.2,3.15) += (6.6,0) -= (7.7,0) (-11.6,4.15) += (6.5,0) -= (7.0,0) (-12.3,5.15) += (5.0,0) -= (5.8,0) (-6.3,6.15) += (9.2,0) -= (9.0,0) (-12.1,7.15) += (10.5,0) -= (11.7,0)};
+\addlegendentry{B: kardeş bilinen}
+\addplot[only marks, mark=square*, mark size=1.4pt, color={rgb,255:red,137;green,135;blue,129},
+  error bars/.cd, x dir=both, x explicit, error bar style={line width=0.9pt}] coordinates {(-0.9,-0.15) += (0.9,0) -= (1.1,0) (1.1,0.85) += (1.4,0) -= (1.4,0) (0.3,1.85) += (2.3,0) -= (2.7,0) (1.4,2.85) += (2.1,0) -= (2.2,0) (0.4,3.85) += (3.9,0) -= (2.9,0) (-0.1,4.85) += (2.9,0) -= (2.9,0) (4.2,5.85) += (8.6,0) -= (6.6,0) (0.9,6.85) += (3.2,0) -= (3.3,0)};
+\addlegendentry{C: sahte takas}
+\end{axis}
+\end{tikzpicture}
+\caption{Eşleştirilmiş deneyde aynı hedef niyetin ret oranının temel bölmeye (A) göre değişimi. Kardeş niyetin
+eğitime eklenmesi (B) için nokta tahmini sekiz koşulun tamamında negatiftir; sahte takas (C) sıfır çevresinde
+kalır. Çubuklar: hedef senaryo düzeyinde küme bootstrap \%95 güven aralığı. Asıl sınanan B$-$C farkı
+Tablo~\ref{tab:paired}'dedir.}
+\label{fig:paired}
+\end{figure}

@@ -39,7 +39,7 @@ Destek Vektör Makinesi (DVM), k-En Yakın Komşu (k-NN) ve Gauss Karışım Mod
 tespitini karşılaştırıyoruz. Bilinmeyen niyetler üç rejimle seçilir: rastgele (R1), tüm senaryonun dışarıda
 bırakılması (R2) ve her bilinmeyenin bilinen bir kardeş niyeti olması (R3). Ret eşikleri yalnızca bilinen
 niyetlerin doğrulama verisiyle, konformal $p$-değerleri kullanılarak kalibre edilir; böylece bilinmeyen
-verisi hiçbir aşamada kullanılmaz. Dokuz hat ve 60 bölmede, \%95 bilinen kabul oranında en iyi klasik yöntem
+verisi hiçbir aşamada kullanılmaz. 14 hat ve 60 bölmede, \%95 bilinen kabul oranında en iyi klasik yöntem
 (karakter n-gram TF-IDF + LR) bilinmeyen niyetlerin ortalama \%27{,}7'sini reddeder; tespit R2'de en kolay,
 R3'te en zordur. Eşleştirilmiş bir deneyde, aynı bilinmeyen niyetin tek bir kardeşinin eğitime eklenmesi aynı
 test ifadelerinde ret oranını 6--13 puan düşürürken sahte takas etkisizdir. Dondurulmuş E5 gömmeleri ve ince
@@ -56,7 +56,7 @@ compare Logistic Regression, SVM, k-NN and Gaussian Mixture Models for unknown-i
 75\% of the intents known. Unknown intents are chosen by three regimes: random (R1), whole held-out scenarios
 (R2), and sibling hold-out where every unknown intent keeps a known sibling (R3). Rejection thresholds are
 calibrated with conformal $p$-values on known-intent validation data only, so no unknown data is ever used.
-Across nine pipelines and 60 splits, at 95\% known acceptance the best classical pipeline (character n-gram
+Across 14 pipelines and 60 splits, at 95\% known acceptance the best classical pipeline (character n-gram
 TF-IDF + LR) rejects 27.7\% of unknown intents on average; whole-scenario unknowns (R2) are easiest and sibling
 unknowns (R3) hardest. In a paired experiment, adding a single sibling of the same unknown intent to training
 lowers its rejection on the same test utterances by 6--13 points, while a sham swap has no effect. Frozen E5
@@ -239,7 +239,8 @@ ile de değişmemiştir (E5 + LR: R2 \%\EFiveLRRtwo{}, R3 \%\EFiveLRRthree{}).
 
 \subsection{Eşleştirilmiş kardeş etkisi}\label{sec:paired}
 \input{tables/paired}
-Tablo~\ref{tab:paired}, eşleştirilmiş deneyin sonuçlarını gösterir. Hedef niyetin tek bir kardeşinin eğitime eklenmesi (B), aynı test ifadelerinde ret oranını sekiz koşulun tamamında düşürmüştür; sahte takas (C) ise ret oranını neredeyse değiştirmemiştir (A'ya göre $-1$ ile $+4$ puan). B$-$C etkisi karakter TF-IDF + LR için $-13{,}0$ (\%50) ve $-11{,}6$ (\%75) puandır ve tüm koşullarda \%95 güven aralığı sıfırı içermez. Eğitim sayısı eşleşmesi zayıf çiftler çıkarıldığında etki büyür ($-8{,}8$ ile $-19{,}5$ puan). Dondurulmuş E5 temsilinde etki küçülür ($-6{,}0$ ile $-12{,}0$ puan) ancak kaybolmaz: daha güçlü bir temsil kardeş karışıklığını azaltır, fakat ortadan kaldırmaz. Bu bulgu, R2 ile R3 arasındaki tanımlayıcı farkın büyük ölçüde kardeş niyetin varlığından kaynaklandığını gösterir.
+\input{figures/fig_paired}
+Tablo~\ref{tab:paired} ve Şekil~\ref{fig:paired}, eşleştirilmiş deneyin sonuçlarını gösterir. Hedef niyetin tek bir kardeşinin eğitime eklenmesi (B), aynı test ifadelerinde ret oranını sekiz koşulun tamamında düşürmüştür; sahte takas (C) ise ret oranını neredeyse değiştirmemiştir (A'ya göre $-1$ ile $+4$ puan). B$-$C etkisi karakter TF-IDF + LR için $-13{,}0$ (\%50) ve $-11{,}6$ (\%75) puandır ve tüm koşullarda \%95 güven aralığı sıfırı içermez. Eğitim sayısı eşleşmesi zayıf çiftler çıkarıldığında etki büyür ($-8{,}8$ ile $-19{,}5$ puan). Dondurulmuş E5 temsilinde etki küçülür ($-6{,}0$ ile $-12{,}0$ puan) ancak kaybolmaz: daha güçlü bir temsil kardeş karışıklığını azaltır, fakat ortadan kaldırmaz. Bu bulgu, R2 ile R3 arasındaki tanımlayıcı farkın büyük ölçüde kardeş niyetin varlığından kaynaklandığını gösterir.
 
 \subsection{BERTurk nöral referansı}
 \input{tables/berturk}
@@ -255,8 +256,8 @@ bir bölme için GPU'da ortalama 90~s eğitim ve çıkarım gerektirirken, karak
 
 \subsection{Eşik seçimi: yalnızca bilinenler ve kâhin eşik}
 \input{tables/thresholds}
-Konformal eşik nominal düzeyini tutar: $\alpha=0{,}05$ için gerçekleşen bilinen kabul oranı dokuz hattın
-ortalamasında \%94{,}7--95{,}3 aralığındadır; tek tek bölmelerde ise \%92{,}5 ile \%97{,}0 arasında değişir
+Konformal eşik nominal düzeyini tutar: $\alpha=0{,}05$ için gerçekleşen bilinen kabul oranı incelenen dokuz hattın
+(altısı Tablo~\ref{tab:thresholds}'te) ortalamasında \%94{,}7--95{,}3 aralığındadır; tek tek bölmelerde ise \%92{,}5 ile \%97{,}0 arasında değişir
 (garanti marjinaldir, bölme başına değildir). $\alpha=0{,}01$ ve $\alpha=0{,}10$ için de ortalama kabul nominal
 değere yakındır (sırasıyla \%98{,}8--99{,}3 ve \%89{,}2--90{,}2). Test kümesinde bilinmeyen etiketleri
 kullanılarak (K+1) makro-F1'i en büyükleyen kâhin eşik, F1$_{K+1}$'i yalnızca 1{,}2--4{,}2 puan artırır ve bunu
@@ -266,7 +267,7 @@ ayırma gücüdür (en iyi hatlarda bile AUROC \%83'ü geçmez).
 
 \subsection{Zorluk eğrisi ve hata analizi}
 \input{figures/fig_difficulty}
-Şekil~\ref{fig:difficulty}, bilinmeyen niyetin LaBSE uzayında en yakın bilinen niyete uzaklığı arttıkça ret
+Şekil~\ref{fig:difficulty}, bilinmeyen niyetin LaBSE~\cite{feng2022labse} uzayında en yakın bilinen niyete uzaklığı arttıkça ret
 oranının düzenli biçimde yükseldiğini gösterir: en yakın dilimde karakter TF-IDF + LR bilinmeyenlerin yalnızca
 \%17{,}7'sini reddederken en uzak dilimde \%42{,}9'unu reddeder. Niyet--bölme düzeyinde (1.331 gözlem, bölmeler
 üzerinden küme bootstrap) Spearman korelasyonu karakter TF-IDF + LR için 0{,}46 [0{,}41; 0{,}51], E5 + LR için
