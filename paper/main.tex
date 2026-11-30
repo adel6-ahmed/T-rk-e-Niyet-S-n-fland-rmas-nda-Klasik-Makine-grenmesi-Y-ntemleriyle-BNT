@@ -12,6 +12,7 @@
 \usepackage{url}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
+\raggedbottom
 
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \input{numbers}
@@ -234,7 +235,7 @@ Dondurulmuş E5 gömmeleri kapalı küme doğruluğunu artırmıştır (E5 + LR:
 LR: \%\CharLRAcc{}); ancak bu kazanç bilinmeyen tespitine yansımamıştır (bilinmeyen duyarlılığı
 \%\EFiveLRRecall{} ve \%\CharLRRecall{}). Daha iyi sınıflandırma, tek başına daha iyi ret anlamına gelmemektedir. Uzaklık temelli k-NN için ham E5 uzayı elverişsizdir (\%\EFiveKNNRecall{}); E5
 gömmelerinin dar bir koni içinde toplanması kosinüs uzaklıklarını sıkıştırır. Bilinen eğitim verisiyle
-merkezleyen PCA dönüşümü sonrasında k-NN \%\EFivePKNNRecall{}'e yükselmiştir. R3'ün en zor rejim olması E5
+merkezleyen PCA dönüşümü sonrasında k-NN \%\EFivePKNNRecall{}'ye yükselmiştir. R3'ün en zor rejim olması E5
 ile de değişmemiştir (E5 + LR: R2 \%\EFiveLRRtwo{}, R3 \%\EFiveLRRthree{}).
 
 \subsection{Eşleştirilmiş kardeş etkisi}\label{sec:paired}
